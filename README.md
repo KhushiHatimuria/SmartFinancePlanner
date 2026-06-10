@@ -301,7 +301,7 @@ This project is open-source and available under the MIT License.
 
 ## 👨‍💻 Author
 
-Developed by **Khushi Hatimuria**
+Developed by **Khushi Hatimuria** and **Nisha Sinha**
 
 
 
