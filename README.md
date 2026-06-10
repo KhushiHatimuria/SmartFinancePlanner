@@ -4,7 +4,9 @@ Here’s a clean, professional **README.md** you can paste directly into your pr
 
 # 💰 Smart Finance Planner
 
-A full-stack web application that helps users **track expenses, manage budgets, and gain financial insights** in a simple and intuitive way.
+## Overview
+
+FinTrack is a web-based personal financial management application that helps users track transactions, set financial goals, manage budgets, and receive AI-powered financial planning insights. The application features a clean, modern interface inspired by Linear and Notion's design systems, with a focus on data clarity and professional presentation.
 
 ---
 
@@ -113,11 +115,9 @@ http://localhost:5173
 * 🔔 Budget alerts & notifications
 * ☁️ Cloud deployment
 ---
-# FinTrack - Smart Personal Financial Tracker
 
-## Overview
 
-FinTrack is a web-based personal financial management application that helps users track transactions, set financial goals, manage budgets, and receive AI-powered financial planning insights. The application features a clean, modern interface inspired by Linear and Notion's design systems, with a focus on data clarity and professional presentation.
+
 
 **Core Features:**
 - Transaction tracking with categorization
